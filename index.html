@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta
+      name="description"
+      content="Priyanshu Pal — Builder & Interactive Software. Crafting tactile web apps, AI systems, 3D labs, and cross-platform tools."
+    />
+    <meta name="theme-color" content="#0C0C0C" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" as="image" href="/assets/drako-hero.webp" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Priyanshu Pal — Builder &amp; Interactive Software</title>
+    <script>
+      (function () {
+        var ua = navigator.userAgent || '';
+        var isSafari =
+          /Safari/i.test(ua) && !/Chrome|Chromium|Edg|CriOS|FxiOS|OPR|Android/i.test(ua);
+        var isChromium = /Chrome|Chromium|Edg/i.test(ua) && !isSafari;
+        if (isChromium) {
+          document.documentElement.classList.add('lg-chromium');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:fixed;width:0;height:0;overflow:hidden;pointer-events:none" aria-hidden="true"><defs><filter id="portfolio-ios26-rim-refract" x="-8%" y="-8%" width="116%" height="116%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.012" numOctaves="1" seed="7" result="noise"/><feGaussianBlur in="noise" stdDeviation="2.4" result="soft"/><feDisplacementMap in="SourceGraphic" in2="soft" scale="8" xChannelSelector="R" yChannelSelector="G"/></filter></defs></svg>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
