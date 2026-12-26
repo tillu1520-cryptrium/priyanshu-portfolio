@@ -34,13 +34,13 @@ export const GITHUB_PROFILE_URL = 'https://github.com/tillu1520-cryptrium';
 export const MATHS_MASTER_WEB_URL = 'https://maths-master-studio.vercel.app/';
 
 export const MATHS_MASTER_APK_URL =
-  'https://github.com/tillu1520-cryptrium/maths-master-studio/releases/latest/download/MathsMasterStudio.apk';
+  'https://github.com/tillu1520-cryptrium/maths-master-releases/releases/latest/download/MathsMasterStudio.apk';
 
 export const MATHS_MASTER_REPO_URL =
-  'https://github.com/tillu1520-cryptrium/maths-master-studio';
+  'https://github.com/tillu1520-cryptrium/maths-master-releases';
 
 export const MATHS_MASTER_RELEASES_API =
-  'https://api.github.com/repos/tillu1520-cryptrium/maths-master-studio/releases/latest';
+  'https://api.github.com/repos/tillu1520-cryptrium/maths-master-releases/releases/latest';
 
 export interface CapabilityItem {
   number: string;

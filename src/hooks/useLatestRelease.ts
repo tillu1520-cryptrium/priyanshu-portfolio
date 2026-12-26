@@ -48,7 +48,7 @@ function isSafeHttpsUrl(value: unknown): value is string {
 }
 
 const FALLBACK_STATE: LatestReleaseState = {
-  tagName: 'v2.2.0',
+  tagName: 'v2.2.3',
   releaseUrl: `${MATHS_MASTER_REPO_URL}/releases/latest`,
   publishedAt: null,
   apkAsset: {
@@ -83,7 +83,7 @@ export function useLatestRelease(): LatestReleaseState {
         const tagName =
           typeof data.tag_name === 'string' && data.tag_name.trim().length > 0
             ? data.tag_name.trim()
-            : 'v2.2.0';
+            : 'v2.2.3';
         const releaseUrl = isSafeHttpsUrl(data.html_url)
           ? data.html_url
           : `${MATHS_MASTER_REPO_URL}/releases/latest`;
